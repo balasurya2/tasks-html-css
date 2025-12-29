@@ -1,0 +1,85 @@
+*{
+  margin: 0px;
+  padding:0px;
+  box-sizing: border-box;
+
+}
+header{
+  display: flex;
+  padding: 15px 30px;
+  justify-content: space-between;
+  background-color: black;
+  color: white;
+}
+.top:hover{
+  cursor: pointer;
+  transform: scale(1.1);
+}
+nav a{
+  color: white;
+  padding: 15px;
+  cursor: pointer;
+}
+a:hover{
+  color: dimgrey;
+}
+.home{
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+  background-color:bisque ;
+  color: rgb(31, 28, 28);
+  
+  
+
+}
+.h:hover{
+  cursor: pointer;
+  transform: scale(1.1);
+}
+section{
+  text-align: center;
+  padding: 50px 20px;
+}
+.skill .div{
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+gap: 15px;
+margin: 20px;
+cursor: pointer;
+}
+.div div{
+  background: aqua;
+  padding: 15px;
+  border-radius: 8px;
+}
+.div div:hover{
+  transform: scale(1.1);
+}
+form{
+  margin-right: auto;
+  margin-left: auto;
+  padding: 20px;
+  width: 320px;
+  display: flex;
+  flex-direction: column;
+}
+input{
+  padding: 3px;
+  margin-bottom: 10px;
+}
+.input{
+  padding: 20px;
+}
+.btn{
+  height: 25px;
+  color: black;
+  background-color: yellow;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.btn:hover{
+  background-color: green;
+}
